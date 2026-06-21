@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Airbnb Sydney — ตัวเลือกห้องพัก 16–24 ก.ค. 2026</title>
+<style>
+  :root{
+    --bg:#0f1419; --card:#1a2129; --line:#2b3540; --ink:#e8edf2; --sub:#9fb0c0;
+    --ok:#34d399; --warn:#fbbf24; --bad:#f87171; --brand:#ff385c; --gold:#ffd76a;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"Segoe UI","Helvetica Neue","Noto Sans Thai",sans-serif;
+    background:radial-gradient(1200px 600px at 50% -10%,#1d2730,#0f1419);color:var(--ink);
+    line-height:1.6;padding:32px 16px 80px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto}
+  header{text-align:center;margin-bottom:28px}
+  .kicker{color:var(--brand);font-weight:700;letter-spacing:.12em;font-size:13px;text-transform:uppercase}
+  h1{font-size:30px;margin:6px 0 10px;line-height:1.25}
+  .meta{color:var(--sub);font-size:15px}
+  .meta b{color:var(--ink)}
+  .legend{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:16px;font-size:13px;color:var(--sub)}
+  .legend span{background:var(--card);border:1px solid var(--line);padding:5px 12px;border-radius:999px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-top:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;
+    display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .15s,border-color .15s}
+  .card:hover{transform:translateY(-3px);border-color:#3a4756}
+  .card.top{border-color:#caa64a;box-shadow:0 0 0 1px #caa64a55,0 18px 40px -22px #ffd76a55}
+
+  .rankrow{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .rank{font-size:13px;font-weight:800;padding:4px 11px;border-radius:999px;background:#2a3340;color:var(--ink)}
+  .rank.g{background:linear-gradient(135deg,#ffd76a,#e0a92e);color:#3a2c00}
+  .score{margin-left:auto;font-weight:800;font-size:15px;color:var(--gold)}
+  .score small{color:var(--sub);font-weight:600}
+
+  h2{font-size:19px;line-height:1.3;margin-bottom:4px}
+  .loc{color:var(--sub);font-size:14px;margin-bottom:14px}
+  .loc::before{content:"📍 "}
+
+  .stats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .pill{font-size:13px;background:#10171f;border:1px solid var(--line);border-radius:10px;padding:6px 11px;color:var(--ink)}
+  .pill b{color:#fff}
+  .price{color:#fff;font-weight:800}
+  .price .strike{color:var(--sub);text-decoration:line-through;font-weight:500;margin-left:6px;font-size:12px}
+  .rating .st{color:var(--gold)}
+
+  ul{list-style:none;font-size:14px;display:flex;flex-direction:column;gap:6px;margin-bottom:8px}
+  li{padding-left:24px;position:relative;color:#d7e0e8}
+  li.ok::before{content:"✓";position:absolute;left:0;color:var(--ok);font-weight:800}
+  li.warn::before{content:"!";position:absolute;left:2px;color:var(--warn);font-weight:800}
+  li.bad::before{content:"✕";position:absolute;left:1px;color:var(--bad);font-weight:800}
+
+  .btn{margin-top:auto;display:inline-block;text-align:center;text-decoration:none;
+    background:var(--brand);color:#fff;font-weight:700;padding:11px;border-radius:12px;margin-top:16px;
+    transition:filter .15s}
+  .btn:hover{filter:brightness(1.08)}
+  .tag{position:absolute;top:0;right:0;background:#caa64a;color:#3a2c00;font-size:11px;font-weight:800;
+    padding:4px 12px;border-bottom-left-radius:12px;letter-spacing:.03em}
+  .tag.over{background:var(--bad);color:#fff}
+
+  .note{margin-top:32px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+  .note h3{font-size:16px;margin-bottom:10px}
+  .note p{color:var(--sub);font-size:14px;margin-bottom:6px}
+  .note b{color:var(--ink)}
+  footer{text-align:center;color:var(--sub);font-size:13px;margin-top:34px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">X-Files · ระบบเลขา Mr.Foxx</div>
+    <h1>🏠 ตัวเลือกห้องพัก Airbnb — Sydney</h1>
+    <p class="meta"><b>16–24 ก.ค. 2026</b> · 8 คืน · 4 คน · งบ <b>≤ ฿60,000</b> · ราคารวมค่าธรรมเนียมแล้ว</p>
+    <div class="legend">
+      <span>✓ ผ่านเกณฑ์</span><span>! ต้องระวัง</span><span>✕ ไม่ผ่าน</span>
+      <span>ตรวจ บันได · เจ้าของ · ความปลอดภัย รายตัว</span>
+    </div>
+  </header>
+
+  <div class="grid">
+
+    <!-- CARD 1 -->
+    <div class="card top">
+      <div class="tag">★ ผ่านครบทุกเงื่อนไข</div>
+      <div class="rankrow">
+        <span class="rank g">อันดับ 1</span>
+        <span class="score">9.2<small>/10</small></span>
+      </div>
+      <h2>Urban Comfort apartment</h2>
+      <div class="loc">Sydney CBD — ใจกลางเมือง</div>
+      <div class="stats">
+        <span class="pill price">฿57,086</span>
+        <span class="pill rating"><span class="st">★</span> 5.0 (5)</span>
+        <span class="pill">🛏️ <b>2 queen</b></span>
+      </div>
+      <ul>
+        <li class="ok">2 queen จริง (ห้องละ 1) + sofa bed เสริม</li>
+        <li class="ok">มีลิฟต์ — ไม่ต้องขึ้นบันได</li>
+        <li class="ok">เจ้าของ Joe ตอบใน 1 ชม. ยืดหยุ่นเช็คอิน/เอาท์ ไม่ตามชาร์จ</li>
+        <li class="ok">ปลอดภัยสุด: มีทั้ง smoke + CO alarm</li>
+        <li class="warn">รีวิวยังน้อย (5) · เจ้าของเพิ่งโฮสต์ 3 เดือน — แต่ 5 ดาวเต็มทุกหัวข้อ</li>
+      </ul>
+      <a class="btn" href="https://www.airbnb.com/rooms/1637652978291285409" target="_blank" rel="noopener">ดูบน Airbnb →</a>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card top">
+      <div class="tag">★ ผ่านครบทุกเงื่อนไข</div>
+      <div class="rankrow">
+        <span class="rank g">อันดับ 2</span>
+        <span class="score">9.0<small>/10</small></span>
+      </div>
+      <h2>CBD City Living — Haymarket</h2>
+      <div class="loc">Haymarket / Chinatown — ทำเลดีสุด</div>
+      <div class="stats">
+        <span class="pill price">฿58,284</span>
+        <span class="pill rating"><span class="st">★</span> 5.0 (2) ใหม่</span>
+        <span class="pill">🛏️ <b>2 queen</b></span>
+      </div>
+      <ul>
+        <li class="ok">2 queen + double bed ในห้องนั่งเล่น</li>
+        <li class="ok">มีลิฟต์ — ไม่ต้องขึ้นบันได</li>
+        <li class="ok">เดิน Chinatown 2 / Paddy's 3 / Darling Harbour 8 / ICC 10 นาที</li>
+        <li class="ok">เจ้าของ Daisy เป็นมิตร ตอบไว · กฎบ้านปกติ ไม่มีรายการปรับเงิน</li>
+        <li class="warn">ยูนิตนี้มี 2 รีวิว (ทั้งคู่ 5 ดาว) · มี smoke alarm (CO ไม่ระบุ)</li>
+      </ul>
+      <a class="btn" href="https://www.airbnb.com/rooms/1698997519171743752" target="_blank" rel="noopener">ดูบน Airbnb →</a>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card">
+      <div class="rankrow">
+        <span class="rank">อันดับ 3</span>
+        <span class="score">7.0<small>/10</small></span>
+      </div>
+      <h2>X Beachside 2BR — Bondi Beach</h2>
+      <div class="loc">Bondi Beach — ติดหาด (ไม่ใช่ CBD)</div>
+      <div class="stats">
+        <span class="pill price">฿47,784</span>
+        <span class="pill rating"><span class="st">★</span> 4.97 (31) · Superhost</span>
+        <span class="pill">🛏️ <b>2 queen</b></span>
+      </div>
+      <ul>
+        <li class="ok">2 queen · เจ้าของ Grazy ระดับเทพ 8 ปี / 2,755 รีวิว</li>
+        <li class="ok">ราคาถูกสุด + รีวิวเยอะ/ดีสุด · ติดหาด Bondi</li>
+        <li class="bad">ไม่ใช่ CBD — ห่าง ~8 กม. (รถเมล์ 30–40 นาที)</li>
+        <li class="warn">ไม่ระบุลิฟต์ — ตึกเตี้ย อาจต้องขึ้นบันได</li>
+        <li class="warn">กฎปรับเงินยาว: ปาร์ตี้ $2,500 / เช็คเอาท์สาย $500 / สูบบุหรี่ $1,200 · ไม่มี CO alarm</li>
+      </ul>
+      <a class="btn" href="https://www.airbnb.com/rooms/958267369677255909" target="_blank" rel="noopener">ดูบน Airbnb →</a>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card">
+      <div class="tag over">เกินงบ ~฿3k</div>
+      <div class="rankrow">
+        <span class="rank">อันดับ 4</span>
+        <span class="score">8.5<small>/10</small></span>
+      </div>
+      <h2>Pyrmont Escape — Pool &amp; Parking</h2>
+      <div class="loc">Pyrmont — เดินถึง Fish Market / Star / Darling Harbour</div>
+      <div class="stats">
+        <span class="pill price">฿63,009 <span class="strike">฿68,896</span></span>
+        <span class="pill rating"><span class="st">★</span> 4.93 (14)</span>
+        <span class="pill">🛏️ <b>2 king</b></span>
+      </div>
+      <ul>
+        <li class="ok">2 king · มีลิฟต์ (ground + ที่จอดรถ)</li>
+        <li class="ok">pool + gym + ที่จอดรถส่วนตัว · light rail ตรงข้ามไป Chinatown/CBD</li>
+        <li class="ok">เจ้าของบริษัทมือโปร ตอบใน 1 ชม.</li>
+        <li class="warn">เกินงบ ~฿3,000 · รีวิวบ่นรูปดูใหม่กว่าจริง + เช็คอินยุ่งนิดหน่อย · ไม่มี CO alarm</li>
+      </ul>
+      <a class="btn" href="https://www.airbnb.com/rooms/1369282277882116603" target="_blank" rel="noopener">ดูบน Airbnb →</a>
+    </div>
+
+  </div>
+
+  <div class="note">
+    <h3>📌 สรุป &amp; ตัวสำรอง</h3>
+    <p>ตัวที่ <b>ผ่านครบทุกเงื่อนไขเป๊ะ</b> (2 queen/king · ≤฿60k · รีวิวดี · CBD-zone · มีลิฟต์ · เจ้าของไม่ตามชาร์จ · ปลอดภัย) คือ <b>อันดับ 1 และ 2</b> — แนะนำจองหนึ่งใน 2 ตัวนี้</p>
+    <p>ตัวสำรอง 2-queen ในโซน Ultimo/Glebe ราคาถูก (<b>฿48,696</b> / <b>฿57,260</b>) แต่ <b>ยังไม่มีรีวิวเลย</b> จึงไม่จัดอันดับ (ตกข้อ "รีวิวดี")</p>
+  </div>
+
+  <footer>
+    ข้อมูลจาก Airbnb ณ 22 มิ.ย. 2026 · ราคา/ห้องว่างอาจเปลี่ยน โปรดเช็คอีกครั้งก่อนจอง<br>
+    จัดทำโดย X-Files · ระบบเลขาของ Mr.Foxx
+  </footer>
+</div>
+</body>
+</html>
